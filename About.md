@@ -10,3 +10,5 @@ It uses the PPU and DSP implementation from [LakeSnes](https://github.com/elzo-d
 Additionally, it can be configured to also run the original machine code side by side. Then the RAM state is compared after each frame, to verify that the C implementation is correct.
 
 I got much assistance from spannierism's Zelda 3 JP disassembly and the other ones that documented loads of function names and variables.
+
+[Snesrev's Zelda3 Discord Server](https://discord.com/invite/AJJbJAzNNJ)
