@@ -1,8 +1,6 @@
 Welcome to the zelda3 wiki!
 
-![logo (2)](https://user-images.githubusercontent.com/84041391/192799764-1d16b74a-3a12-4388-8970-e50b954106a0.png)
-
-
+![zelda3-logo](https://user-images.githubusercontent.com/84041391/192803400-f39bd325-5e67-4bdd-96ab-873018d28338.png)
 
 [Building on MSYS2](https://github.com/snesrev/zelda3/wiki/Building-on-MSYS2)
 
