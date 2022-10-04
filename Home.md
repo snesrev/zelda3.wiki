@@ -1,14 +1,18 @@
+
+
+
 Welcome to the zelda3 wiki!
 
-![zelda3-logo](https://user-images.githubusercontent.com/84041391/192803400-f39bd325-5e67-4bdd-96ab-873018d28338.png)
+[[1. Getting Started]]
 
-[Building on MSYS2](https://github.com/snesrev/zelda3/wiki/Building-on-MSYS2)
+[[2. Cloning and Setup]]
 
-[How To compile](https://github.com/snesrev/zelda3/wiki/Compiling-a-Link-to-the-Past)
+[[3. Building]]
 
-[Usage and Controls](https://github.com/snesrev/zelda3/wiki/Usage-and-controls)
+[[4. Additional Features]]
 
-[Additional features](https://github.com/snesrev/zelda3/wiki/Additional-features)
+![link computer 5](https://user-images.githubusercontent.com/114783946/193422264-36e59bac-68b4-437f-819d-ea292efa6466.png)
 
-[About](https://github.com/snesrev/zelda3/wiki/About)
+
+
 
