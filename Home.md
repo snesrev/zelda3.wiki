@@ -11,6 +11,8 @@ Welcome to the zelda3 wiki!
 
 [[4. Additional Features]]
 
+[[(Switch Port]]
+
 ![link computer 5](https://user-images.githubusercontent.com/114783946/193422264-36e59bac-68b4-437f-819d-ea292efa6466.png)
 
 
