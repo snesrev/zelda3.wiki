@@ -78,6 +78,7 @@ if you have existing saves you can copy and paste them here also. if your save e
 transfer the entire zelda3 folder to your `switch` folder on your switch and will be on the homebrew menu
 
 ![icon](https://user-images.githubusercontent.com/114783946/195247500-a745211d-3bb4-4696-a067-c69e99e20c7c.jpg)
+Image and Port by: [Lywx](https://github.com/KiritoDv)
 
 
 
