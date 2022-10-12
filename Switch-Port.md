@@ -8,6 +8,8 @@
 
 ****
 
+**[Atmosphere](https://nh-server.github.io/switch-guide/)**
+
 **[Devkitpro](https://devkitpro.org/wiki/Getting_Started)** Pacman
 
 macOS:
