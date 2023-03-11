@@ -18,6 +18,8 @@
 
 [[4. Additional Features]]
 
+[Multi-Language Support](https://github.com/snesrev/zelda3/wiki/2.-Cloning-and-Setup#multi-language-support)
+
 [[Switch Port]]
 
 [Troubleshooting/](Troubleshooting-%5C-Additional-Setup)  
